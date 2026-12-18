@@ -18,3 +18,8 @@ node contract.test.mjs
 node regression.test.mjs
 ```
 Expected: isolated host-mediated tool contract: PASS / conclusion nudging: PASS / reasoning fallback + marker + no-conclusion regression: PASS
+## Install before running tests
+```
+npm install
+```
+The tests import the bundled plugin lib, which depends on packages such as `undici` declared in `package.json`.
